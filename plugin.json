@@ -1,0 +1,17 @@
+{
+  "name": "web-realtime-websocket-sse-ui",
+  "displayName": "Resilient Real-Time UI Updates via WebSockets and SSE (Cập nhật UI Thời gian Thực Bền bỉ qua WebSockets và SSE)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-realtime-websocket-sse-ui",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Resilient Real-Time UI Updates via WebSockets and SSE | Cập nhật UI Thời gian Thực Bền bỉ qua WebSockets và SSE - Triển khai luồng dữ liệu thời gian thực ổn định trên frontend bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-realtime-websocket-sse-ui (Cập nhật UI Thời gian Thực Bền bỉ qua WebSockets và SSE) to my current task",
+    "Validate inputs and checklist for web-realtime-websocket-sse-ui"
+  ]
+}
